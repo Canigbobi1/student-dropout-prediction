@@ -1,4 +1,4 @@
-# 🎓 Student Dropout Prediction — Tech Training Programme
+# Student Dropout Prediction — Tech Training Programme
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen) ![Accuracy](https://img.shields.io/badge/Model_Accuracy-82%25-green)
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Early identification of at-risk students is one of the highest-ROI interventions a training programme can make. This project analyses student behavioural and demographic data across **4 cohorts** of a Nigerian tech training programme offering courses in Data Analytics, UI/UX Design, Cybersecurity, Generative AI, and Virtual Assistant skills.
 
@@ -14,13 +14,13 @@ A **Logistic Regression classifier** flags at-risk students 2–4 weeks before t
 
 ---
 
-## 🎯 Business Problem
+## Business Problem
 
 With a 25% dropout rate across cohorts, the programme was losing both revenue and student potential. The challenge: identify *which* students are likely to drop out *early enough* to do something about it.
 
 ---
 
-## 📊 Key Results
+## Key Results
 
 | Metric | Value |
 |--------|-------|
@@ -31,7 +31,7 @@ With a 25% dropout rate across cohorts, the programme was losing both revenue an
 
 ---
 
-## 💡 Top Dropout Risk Signals
+## Top Dropout Risk Signals
 
 1. **Attendance < 60%** — single strongest predictor
 2. **Incomplete payment** — financial stress drives disengagement
@@ -41,7 +41,7 @@ With a 25% dropout rate across cohorts, the programme was losing both revenue an
 
 ---
 
-## 📈 Sample Visualisations
+## Sample Visualisations
 
 ### Cohort Completion Rate — Tracking Improvement Over Time
 ![Cohort Progression](outputs/04_cohort_progression.png)
@@ -57,7 +57,7 @@ With a 25% dropout rate across cohorts, the programme was losing both revenue an
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 student-dropout-prediction/
@@ -74,7 +74,7 @@ student-dropout-prediction/
 
 ---
 
-## 🛠️ Tools & Stack
+## Tools & Stack
 
 | Layer | Tool |
 |-------|------|
@@ -86,7 +86,7 @@ student-dropout-prediction/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ```bash
 git clone https://github.com/Canigbobi1/student-dropout-prediction.git
@@ -97,7 +97,7 @@ jupyter notebook notebooks/student_dropout_prediction.ipynb
 
 ---
 
-## 📋 Recommendations Summary
+## Recommendations Summary
 
 | Action | Expected Impact |
 |--------|----------------|
@@ -110,9 +110,9 @@ jupyter notebook notebooks/student_dropout_prediction.ipynb
 
 ## 👤 Author
 
-**Churchill Anigbobi** — Data Analyst | ML Practitioner | MSc AI (University of Bristol, incoming)
+**Churchill Anigbobi** — Data Analyst | ML Practitioner 
 
-- 🌐 [LinkedIn](https://linkedin.com/in/churchill-anigbobi)
+- 🌐 [LinkedIn](https://www.linkedin.com/in/churchill-anigbobi-1bba3b179/)
 - 🐙 [GitHub](https://github.com/Canigbobi1)
 - 📧 canigbobi@gmail.com
 
